@@ -1,0 +1,12 @@
+# JMeter software folder
+jmeter/apache-jmeter-*/
+
+# Test results aur logs
+*.jtl
+*.log
+*report*/
+
+# Spring Boot compiled files aur IDE settings
+app/target/
+.idea/
+*.iml
